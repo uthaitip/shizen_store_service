@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F7F5F0;
+  --ink: #1A1A1A;
+  --gold: #C9A96E;
+  --border: #E8E4DC;
+  --muted: #6B6B6B;
+}
+
+html {
+  font-size: 20px;
+}
+
+body {
+  font-family: 'Sarabun', sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+}

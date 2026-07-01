@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.env
+*.env.*
+CLAUDE.md
+*.md
+.claude/
+nul
